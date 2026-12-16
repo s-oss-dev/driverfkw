@@ -111,12 +111,12 @@ sudo apt install python3 python3-gi gir1.2-gtk-3.0 policykit-1 pciutils usbutils
 
 #### En Fedora:
 ```bash
-sudo dnf install python3 python3-gobject gtk4 libadwaita pciutils polkit fwupd
+sudo dnf install python3 python3-gobject gtk3 pciutils usbutils lshw polkit fwupd
 ```
 
 #### En Arch Linux / Manjaro:
 ```bash
-sudo pacman -S python python-gobject gtk4 libadwaita pciutils polkit fwupd
+sudo pacman -S python python-gobject gtk3 pciutils usbutils lshw polkit fwupd
 ```
 
 ### 2. Ejecutar desde el Código Fuente

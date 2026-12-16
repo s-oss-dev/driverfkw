@@ -27,11 +27,12 @@ Los archivos del proyecto se encuentran en la carpeta [`ejecutables/driverfkw/`]
 En la sección **[Releases](https://github.com/s-oss-dev/driverfkw/releases)** tienes disponibles las dos opciones:
 
 ### Opción 1: Paquete `.deb` (Ubuntu / Debian / Linux Mint / Pop!_OS)
-Descarga `driverfkw_1.0.0_all.deb` e instálalo con:
+Descarga `driverfkw_1.0.0_all.deb` e instálalo (incluye e instala automáticamente dependencias como `lshw` y `usbutils`):
 ```bash
+sudo apt update
 sudo apt install ./driverfkw_1.0.0_all.deb
 ```
-*(O alternativamente: `sudo dpkg -i driverfkw_1.0.0_all.deb && sudo apt install -f`)*
+*(Si usas `dpkg`, ejecuta `sudo dpkg -i driverfkw_1.0.0_all.deb && sudo apt install -f` para instalar las dependencias como `lshw` y `usbutils`).*
 
 Después podrás abrirlo desde el menú de aplicaciones o ejecutando `driverfkw` en la terminal.
 
@@ -42,10 +43,20 @@ unzip driverfkw_1.0.0.zip
 cd driverfkw
 ```
 
-Instala las dependencias del sistema si aún no las tienes:
-- **Ubuntu / Debian**: `sudo apt install python3 python3-gi gir1.2-gtk-3.0 policykit-1 pciutils usbutils lshw`
-- **Fedora**: `sudo dnf install python3 python3-gobject gtk3 pciutils polkit fwupd`
-- **Arch Linux**: `sudo pacman -S python python-gobject gtk3 pciutils polkit fwupd`
+Instala primero las dependencias del sistema (incluyendo `lshw` y `usbutils`):
+- **Ubuntu / Debian**:
+  ```bash
+  sudo apt update
+  sudo apt install python3 python3-gi gir1.2-gtk-3.0 policykit-1 pciutils usbutils lshw
+  ```
+- **Fedora**:
+  ```bash
+  sudo dnf install python3 python3-gobject gtk3 pciutils usbutils lshw polkit fwupd
+  ```
+- **Arch Linux / Manjaro**:
+  ```bash
+  sudo pacman -S python python-gobject gtk3 pciutils usbutils lshw polkit fwupd
+  ```
 
 Y ejecútalo directamente:
 ```bash
