@@ -1,0 +1,82 @@
+# English translations for DriverFKW.
+# Copyright (C) 2026 DriverFKW Team
+msgid ""
+msgstr ""
+"Project-Id-Version: DriverFKW 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 10:00+0100\n"
+"PO-Revision-Date: 2026-10-26 10:00+0100\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Todas las categorías"
+msgstr "All categories"
+
+msgid "Tarjetas Gráficas (GPU)"
+msgstr "Graphics Cards (GPU)"
+
+msgid "Red e Inalámbrico (WiFi/Ethernet)"
+msgstr "Network & Wireless (WiFi/Ethernet)"
+
+msgid "Procesador (CPU)"
+msgstr "Processor (CPU)"
+
+msgid "Placa Base y BIOS"
+msgstr "Motherboard & BIOS"
+
+msgid "Audio"
+msgstr "Audio Devices"
+
+msgid "Almacenamiento (NVMe/SSD)"
+msgstr "Storage (NVMe/SSD)"
+
+msgid "Firmware (fwupd)"
+msgstr "Firmware (fwupd)"
+
+msgid "Cámara / Periféricos"
+msgstr "Camera & Peripherals"
+
+msgid "Simulación"
+msgstr "Dry-Run"
+
+msgid "Volver a escanear hardware"
+msgstr "Rescan hardware"
+
+msgid "Exportar informe de hardware (JSON)"
+msgstr "Export hardware report (JSON)"
+
+msgid "Buscar por nombre, fabricante o ID (ej. 10de, Realtek, WiFi)..."
+msgstr "Search by name, vendor or ID (e.g. 10de, Realtek, WiFi)..."
+
+msgid "Seleccione un componente"
+msgstr "Select a component"
+
+msgid "Haga clic en cualquier dispositivo de la lista para ver su información técnica y controladores disponibles."
+msgstr "Click on any device in the list to view technical information and available drivers."
+
+msgid "Controlador Recomendado Disponible"
+msgstr "Recommended Driver Available"
+
+msgid "Instalar Driver"
+msgstr "Install Driver"
+
+msgid "Confirmar e Instalar"
+msgstr "Confirm & Install"
+
+msgid "Iniciar Simulación"
+msgstr "Start Simulation"
+
+msgid "Cancelar"
+msgstr "Cancel"
+
+msgid "Cerrar"
+msgstr "Close"
+
+msgid "Reiniciar Ahora"
+msgstr "Reboot Now"
+
+msgid "MODO SIMULACIÓN ACTIVO: Los comandos no modificarán el sistema."
+msgstr "DRY-RUN SIMULATION ACTIVE: Commands will not modify system files."

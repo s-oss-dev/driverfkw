@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c3e50"/>
+      <stop offset="100%" stop-color="#1a252f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c71d8"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ec27e"/>
+      <stop offset="100%" stop-color="#26a269"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded rect -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bg)" stroke="#3e5368" stroke-width="2"/>
+
+  <!-- CPU/GPU Chip Base -->
+  <rect x="34" y="34" width="60" height="60" rx="8" fill="url(#chip)"/>
+  
+  <!-- Circuit pins -->
+  <path d="M44 22v12 M64 22v12 M84 22v12 M44 94v12 M64 94v12 M84 94v12 M22 44h12 M22 64h12 M22 84h12 M94 44h12 M94 64h12 M94 84h12" 
+        stroke="#78aeed" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Inner Chip Core -->
+  <rect x="46" y="46" width="36" height="36" rx="4" fill="#1e1e1e"/>
+
+  <!-- Driver Gear / Wrench / Checkmark overlay -->
+  <circle cx="64" cy="64" r="10" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M59 64l4 4 8-8" fill="none" stroke="#2ec27e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

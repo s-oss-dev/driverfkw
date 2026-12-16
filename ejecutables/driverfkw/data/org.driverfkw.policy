@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>DriverFKW Project</vendor>
+  <vendor_url>https://github.com/driverfkw/driverfkw</vendor_url>
+  <icon_name>org.driverfkw.DriverFKW</icon_name>
+
+  <action id="org.driverfkw.install-driver">
+    <description>Install or update hardware drivers</description>
+    <description xml:lang="es">Instalar o actualizar controladores de hardware</description>
+    <message>Authentication is required to install or remove hardware drivers and firmware</message>
+    <message xml:lang="es">Se requiere autenticación de administrador para instalar o desinstalar controladores de hardware</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/bin/apt-get</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+</policyconfig>

@@ -1,0 +1,82 @@
+# Spanish translations for DriverFKW.
+# Copyright (C) 2026 DriverFKW Team
+msgid ""
+msgstr ""
+"Project-Id-Version: DriverFKW 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-26 10:00+0100\n"
+"PO-Revision-Date: 2026-10-26 10:00+0100\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Todas las categorías"
+msgstr "Todas las categorías"
+
+msgid "Tarjetas Gráficas (GPU)"
+msgstr "Tarjetas Gráficas (GPU)"
+
+msgid "Red e Inalámbrico (WiFi/Ethernet)"
+msgstr "Red e Inalámbrico (WiFi/Ethernet)"
+
+msgid "Procesador (CPU)"
+msgstr "Procesador (CPU)"
+
+msgid "Placa Base y BIOS"
+msgstr "Placa Base y BIOS"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Almacenamiento (NVMe/SSD)"
+msgstr "Almacenamiento (NVMe/SSD)"
+
+msgid "Firmware (fwupd)"
+msgstr "Firmware (fwupd)"
+
+msgid "Cámara / Periféricos"
+msgstr "Cámara / Periféricos"
+
+msgid "Simulación"
+msgstr "Simulación"
+
+msgid "Volver a escanear hardware"
+msgstr "Volver a escanear hardware"
+
+msgid "Exportar informe de hardware (JSON)"
+msgstr "Exportar informe de hardware (JSON)"
+
+msgid "Buscar por nombre, fabricante o ID (ej. 10de, Realtek, WiFi)..."
+msgstr "Buscar por nombre, fabricante o ID (ej. 10de, Realtek, WiFi)..."
+
+msgid "Seleccione un componente"
+msgstr "Seleccione un componente"
+
+msgid "Haga clic en cualquier dispositivo de la lista para ver su información técnica y controladores disponibles."
+msgstr "Haga clic en cualquier dispositivo de la lista para ver su información técnica y controladores disponibles."
+
+msgid "Controlador Recomendado Disponible"
+msgstr "Controlador Recomendado Disponible"
+
+msgid "Instalar Driver"
+msgstr "Instalar Driver"
+
+msgid "Confirmar e Instalar"
+msgstr "Confirmar e Instalar"
+
+msgid "Iniciar Simulación"
+msgstr "Iniciar Simulación"
+
+msgid "Cancelar"
+msgstr "Cancelar"
+
+msgid "Cerrar"
+msgstr "Cerrar"
+
+msgid "Reiniciar Ahora"
+msgstr "Reiniciar Ahora"
+
+msgid "MODO SIMULACIÓN ACTIVO: Los comandos no modificarán el sistema."
+msgstr "MODO SIMULACIÓN ACTIVO: Los comandos no modificarán el sistema."

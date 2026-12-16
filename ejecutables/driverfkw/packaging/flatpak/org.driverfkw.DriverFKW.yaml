@@ -1,0 +1,36 @@
+app-id: org.driverfkw.DriverFKW
+runtime: org.gnome.Platform
+runtime-version: '46'
+sdk: org.gnome.Sdk
+command: driverfkw
+
+finish-args:
+  # Display and graphic acceleration
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --device=all
+
+  # Direct host hardware introspection without requiring root
+  - --filesystem=/sys:ro
+  - --filesystem=/proc:ro
+  - --filesystem=/etc/os-release:ro
+  - --filesystem=host:ro
+
+  # D-Bus integration for fwupd firmware service
+  - --system-talk-name=org.freedesktop.fwupd
+
+  # Ability to execute host package manager via flatpak-spawn when needed
+  - --talk-name=org.freedesktop.Flatpak
+
+modules:
+  - name: driverfkw
+    buildsystem: simple
+    build-commands:
+      - pip3 install --no-index --find-links="file://${PWD}" --prefix=/app .
+      - install -D -m 644 data/org.driverfkw.DriverFKW.desktop /app/share/applications/org.driverfkw.DriverFKW.desktop
+      - install -D -m 644 data/org.driverfkw.DriverFKW.svg /app/share/icons/hicolor/scalable/apps/org.driverfkw.DriverFKW.svg
+      - install -D -m 644 data/drivers_db.json /app/share/driverfkw/drivers_db.json
+    sources:
+      - type: dir
+        path: ../../

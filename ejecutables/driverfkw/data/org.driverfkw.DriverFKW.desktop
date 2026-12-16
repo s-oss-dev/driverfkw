@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=DriverFKW
+GenericName=Hardware & Driver Manager
+GenericName[es]=Gestor de Hardware y Controladores
+Comment=Scan hardware, detect missing drivers, and install recommended drivers securely
+Comment[es]=Escanea el hardware, detecta controladores ausentes e instala los recomendados de forma segura
+Exec=driverfkw
+Icon=org.driverfkw.DriverFKW
+Terminal=false
+Type=Application
+Categories=System;HardwareSettings;Settings;GTK;
+Keywords=driver;hardware;nvidia;wifi;firmware;fwupd;lspci;
+StartupNotify=true

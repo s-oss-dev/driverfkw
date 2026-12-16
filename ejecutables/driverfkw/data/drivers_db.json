@@ -1,0 +1,200 @@
+{
+  "version": "1.0",
+  "pci": {
+    "10de:*": {
+      "name": "Controlador oficial propietario NVIDIA (Series 550 / Producción)",
+      "category": "gpu",
+      "vendor_name": "NVIDIA Corporation",
+      "description_es": "Controlador oficial propietario de NVIDIA con soporte completo para aceleración 3D, Vulkan, CUDA, decodificación por hardware NVDEC/NVENC y trazado de rayos (Ray Tracing). Reemplaza al controlador genérico nouveau.",
+      "description_en": "Official NVIDIA proprietary driver providing full 3D hardware acceleration, Vulkan, CUDA, NVDEC/NVENC encoding/decoding, and ray tracing. Replaces the generic nouveau driver.",
+      "is_proprietary": true,
+      "requires_dkms": true,
+      "reboot_required": true,
+      "secure_boot_warning": true,
+      "conflicts_warning": "Se detectó el módulo nouveau activo. La instalación generará una regla de lista negra (blacklist nouveau) y requerirá reiniciar el equipo.",
+      "packages": {
+        "ubuntu": ["nvidia-driver-550", "nvidia-utils-550"],
+        "debian": ["nvidia-driver", "firmware-misc-nonfree"],
+        "fedora": ["akmod-nvidia", "xorg-x11-drv-nvidia-cuda"],
+        "arch": ["nvidia-dkms", "nvidia-utils", "opencl-nvidia"],
+        "opensuse": ["x11-video-nvidiaG06", "nvidia-glG06"]
+      }
+    },
+    "1002:*": {
+      "name": "Paquetes de aceleración gráfica y cómputo AMD Radeon (Mesa / Vulkan)",
+      "category": "gpu",
+      "vendor_name": "Advanced Micro Devices, Inc.",
+      "description_es": "Controlador y bibliotecas de aceleración 3D Mesa (RADV), Vulkan y aceleración de vídeo VA-API para GPUs AMD Radeon.",
+      "description_en": "Mesa 3D graphics stack (RADV), Vulkan, and VA-API hardware video acceleration packages for AMD Radeon GPUs.",
+      "is_proprietary": false,
+      "requires_dkms": false,
+      "reboot_required": false,
+      "packages": {
+        "ubuntu": ["mesa-vulkan-drivers", "mesa-va-drivers", "libvulkan1"],
+        "debian": ["mesa-vulkan-drivers", "mesa-va-drivers", "firmware-amd-graphics"],
+        "fedora": ["mesa-vulkan-drivers", "mesa-va-drivers-freeworld"],
+        "arch": ["vulkan-radeon", "libva-mesa-driver"],
+        "opensuse": ["Mesa-vulkan-device-select", "libva-vdpau-driver"]
+      }
+    },
+    "8086:46a3": {
+      "name": "Controlador de aceleración de vídeo por hardware Intel (VA-API / Iris)",
+      "category": "gpu",
+      "vendor_name": "Intel Corporation",
+      "description_es": "Controlador de aceleración por hardware de vídeo Intel Media Driver (iHD) y soporte Vulkan (ANV) para gráficos integrados Intel Iris Xe y UHD.",
+      "description_en": "Intel Media Driver (iHD) hardware video acceleration and Vulkan (ANV) support for Intel Iris Xe and UHD integrated graphics.",
+      "is_proprietary": false,
+      "requires_dkms": false,
+      "reboot_required": false,
+      "packages": {
+        "ubuntu": ["intel-media-va-driver-non-free", "mesa-vulkan-drivers"],
+        "debian": ["intel-media-va-driver-non-free", "mesa-vulkan-drivers"],
+        "fedora": ["intel-media-driver", "mesa-vulkan-drivers"],
+        "arch": ["intel-media-driver", "vulkan-intel"],
+        "opensuse": ["intel-media-driver"]
+      }
+    },
+    "14e4:43a0": {
+      "name": "Controlador inalámbrico Broadcom BCM4360 (STA / broadcom-wl)",
+      "category": "wifi",
+      "vendor_name": "Broadcom Inc.",
+      "description_es": "Módulo de kernel privativo broadcom-wl necesario para habilitar conectividad inalámbrica 802.11ac en chips BCM4360.",
+      "description_en": "Broadcom proprietary 802.11ac wireless Linux STA driver for BCM4360 chipsets.",
+      "is_proprietary": true,
+      "requires_dkms": true,
+      "reboot_required": false,
+      "secure_boot_warning": true,
+      "packages": {
+        "ubuntu": ["bcmwl-kernel-source"],
+        "debian": ["broadcom-sta-dkms"],
+        "fedora": ["broadcom-wl"],
+        "arch": ["broadcom-wl-dkms"],
+        "opensuse": ["broadcom-wl"]
+      }
+    },
+    "14e4:4359": {
+      "name": "Controlador inalámbrico Broadcom BCM43228 (broadcom-wl)",
+      "category": "wifi",
+      "vendor_name": "Broadcom Inc.",
+      "description_es": "Módulo broadcom-wl para adaptador inalámbrico 802.11a/b/g/n Broadcom BCM43228.",
+      "description_en": "Broadcom STA module for BCM43228 dual-band wireless adapter.",
+      "is_proprietary": true,
+      "requires_dkms": true,
+      "reboot_required": false,
+      "packages": {
+        "ubuntu": ["bcmwl-kernel-source"],
+        "debian": ["broadcom-sta-dkms"],
+        "fedora": ["broadcom-wl"],
+        "arch": ["broadcom-wl-dkms"],
+        "opensuse": ["broadcom-wl"]
+      }
+    },
+    "10ec:c821": {
+      "name": "Controlador WiFi Realtek RTL8821CE",
+      "category": "wifi",
+      "vendor_name": "Realtek Semiconductor Co., Ltd.",
+      "description_es": "Módulo DKMS para el adaptador inalámbrico 802.11ac Realtek RTL8821CE.",
+      "description_en": "DKMS kernel module for Realtek RTL8821CE 802.11ac WiFi adapter.",
+      "is_proprietary": true,
+      "requires_dkms": true,
+      "reboot_required": false,
+      "secure_boot_warning": true,
+      "packages": {
+        "ubuntu": ["rtl8821ce-dkms"],
+        "debian": ["rtl8821ce-dkms"],
+        "fedora": ["akmod-rtl8821ce"],
+        "arch": ["rtl8821ce-dkms-git"],
+        "opensuse": ["rtl8821ce-kmp-default"]
+      }
+    }
+  },
+  "usb": {
+    "0bda:b812": {
+      "name": "Controlador USB WiFi Realtek RTL8812BU / RTL8822BU",
+      "category": "wifi",
+      "vendor_name": "Realtek Semiconductor Corp.",
+      "description_es": "Módulo DKMS para dongles USB WiFi de alta velocidad RTL88x2BU 802.11ac.",
+      "description_en": "DKMS driver for RTL88x2BU 802.11ac high-speed USB wireless adapters.",
+      "is_proprietary": true,
+      "requires_dkms": true,
+      "reboot_required": false,
+      "packages": {
+        "ubuntu": ["rtl8812au-dkms"],
+        "debian": ["rtl8812au-dkms"],
+        "fedora": ["akmod-rtl8812au"],
+        "arch": ["rtl8812au-dkms-git"],
+        "opensuse": ["rtl8812au-kmp-default"]
+      }
+    },
+    "0bda:8812": {
+      "name": "Controlador USB WiFi Realtek RTL8812AU",
+      "category": "wifi",
+      "vendor_name": "Realtek Semiconductor Corp.",
+      "description_es": "Módulo de kernel DKMS para adaptadores USB RTL8812AU.",
+      "description_en": "DKMS module for Realtek RTL8812AU USB Wi-Fi dongles.",
+      "is_proprietary": true,
+      "requires_dkms": true,
+      "reboot_required": false,
+      "packages": {
+        "ubuntu": ["rtl8812au-dkms"],
+        "debian": ["rtl8812au-dkms"],
+        "fedora": ["akmod-rtl8812au"],
+        "arch": ["rtl8812au-dkms-git"],
+        "opensuse": ["rtl8812au-kmp-default"]
+      }
+    },
+    "27c6:*": {
+      "name": "Demonio y bibliotecas para lector de huellas Goodix",
+      "category": "fingerprint",
+      "vendor_name": "Goodix Technology Co., Ltd.",
+      "description_es": "Servicio fprintd y soporte PAM para autenticación por huella dactilar.",
+      "description_en": "fprintd daemon and PAM integration for biometric fingerprint authentication.",
+      "is_proprietary": false,
+      "requires_dkms": false,
+      "reboot_required": false,
+      "packages": {
+        "ubuntu": ["fprintd", "libpam-fprintd"],
+        "debian": ["fprintd", "libpam-fprintd"],
+        "fedora": ["fprintd", "fprintd-pam"],
+        "arch": ["fprintd"],
+        "opensuse": ["fprintd", "fprintd-pam"]
+      }
+    }
+  },
+  "cpu": {
+    "genuinei:*": {
+      "name": "Microcódigo del procesador Intel (Actualizaciones de seguridad y estabilidad)",
+      "category": "cpu",
+      "vendor_name": "Intel",
+      "description_es": "Actualizaciones de microcódigo del procesador suministradas por Intel para mitigar vulnerabilidades de seguridad de hardware y resolver erratas de la CPU.",
+      "description_en": "Intel processor microcode updates to mitigate CPU hardware vulnerabilities and errata.",
+      "is_proprietary": true,
+      "requires_dkms": false,
+      "reboot_required": true,
+      "packages": {
+        "ubuntu": ["intel-microcode"],
+        "debian": ["intel-microcode"],
+        "fedora": ["microcode_ctl"],
+        "arch": ["intel-ucode"],
+        "opensuse": ["ucode-intel"]
+      }
+    },
+    "authenti:*": {
+      "name": "Microcódigo del procesador AMD (Actualizaciones de seguridad)",
+      "category": "cpu",
+      "vendor_name": "AMD",
+      "description_es": "Actualizaciones de microcódigo de CPU y mitigaciones para procesadores AMD Ryzen/Epyc.",
+      "description_en": "AMD CPU microcode updates and errata fixes.",
+      "is_proprietary": true,
+      "requires_dkms": false,
+      "reboot_required": true,
+      "packages": {
+        "ubuntu": ["amd64-microcode"],
+        "debian": ["amd64-microcode"],
+        "fedora": ["microcode_ctl"],
+        "arch": ["amd-ucode"],
+        "opensuse": ["ucode-amd"]
+      }
+    }
+  }
+}

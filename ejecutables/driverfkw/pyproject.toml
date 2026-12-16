@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driverfkw"
+version = "1.0.0"
+authors = [
+  { name="DriverFKW Team", email="team@driverfkw.org" },
+]
+description = "Hardware scanner and driver installer for Linux"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+]
+dependencies = [
+    "PyGObject>=3.42.0",
+]
+
+[project.scripts]
+driverfkw = "driverfkw.main:main"
+
+[tool.setuptools.packages.find]
+include = ["driverfkw*"]

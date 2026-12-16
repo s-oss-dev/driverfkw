@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+
+# AppRun script for DriverFKW AppImage
+APPDIR="$(dirname "$(readlink -f "$0")")"
+export PATH="${APPDIR}/usr/bin:${PATH}"
+export LD_LIBRARY_PATH="${APPDIR}/usr/lib:${LD_LIBRARY_PATH}"
+export PYTHONPATH="${APPDIR}/usr/lib/python3/dist-packages:${APPDIR}/usr/lib/python3/site-packages:${APPDIR}:${PYTHONPATH}"
+export XDG_DATA_DIRS="${APPDIR}/usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+
+# Ensure system package managers and lspci from host are prioritized
+export PATH="${PATH}:/usr/bin:/bin:/usr/sbin:/sbin"
+
+exec python3 -m driverfkw.main "$@"
